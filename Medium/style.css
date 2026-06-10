@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Open Sans";
+    color: #000000;
+}
+
+a,
+a:visited,
+a:focus,
+a:active {
+  text-decoration: none;
+  outline: none;
+}
+
+
+.orange {color: #eb5d18;}
+
+h1 {
+    font-size: 88px;
+}
+
+h2 {
+    font-size: 72px;
+}
+
+p {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.subtitle {
+    font-size: 32px;
+}
+
+.card {
+    padding: 32px;
+    border: 1px solid #d9d9d9;
+    margin: 32px;
+    max-width: 600px;
+}
+
+.card_subtitle {
+    font-size: 28px;
+    line-height: 32px;
+    font-weight: 500;
+}
+
+.card_text {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.img {
+    width: 500px;
+    height: 500px;
+    border-radius: 12px;
+}

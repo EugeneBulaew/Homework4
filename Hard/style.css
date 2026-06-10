@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.all_courses {
+    padding: 0px 24px 2px 24px;
+}
+
+.header_nav {
+    margin: 0px 0px 12px 0px;
+    padding: 16px 0px 2px 0px;
+}
+
+.number_tel {
+    margin: 0px 20px 12px 0px;
+    padding: 16px 0px 2px 0px;
+}
+
+h1 {
+    margin: 0px 0px 32px 0px;
+}
+
+h2 {
+    margin: 0px 0px 16px 0px;
+}
+
+.content {
+    margin: 8px 0px 0px 0px;
+    padding: 0px 0px 0px 39px;
+}
+
+.footer_text {
+    margin: 16px 0px 24px 0px;
+}
+
+.h2_footer {
+    margin: 7px 0px 24px 0px;
+}
+
+.li_footer {
+    margin: 0px 0px 16px 0px;
+}
+
+.footer_year {
+    margin: 40px 0px 0px 0px;
+}
+
+.footer_ps {
+    padding: 0px 15px 0px 15px;
+}
